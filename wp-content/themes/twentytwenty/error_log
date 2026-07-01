@@ -1,0 +1,148 @@
+[20-Aug-2025 21:26:40 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[26-Aug-2025 20:50:59 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[30-Aug-2025 04:38:51 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[30-Aug-2025 16:28:15 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[11-Sep-2025 10:34:40 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[18-Sep-2025 01:09:14 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[23-Sep-2025 04:30:47 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/functions.php:150
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/functions.php on line 150
+[12-Oct-2025 00:40:39 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[12-Oct-2025 10:02:13 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[14-Oct-2025 08:20:54 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[14-Nov-2025 05:08:27 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[26-Nov-2025 21:47:44 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[01-Dec-2025 04:03:12 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[03-Dec-2025 04:55:09 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[08-Dec-2025 18:44:40 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[08-Dec-2025 23:04:20 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[09-Dec-2025 04:46:08 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[17-Dec-2025 00:21:22 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[17-Dec-2025 23:24:51 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[18-Dec-2025 20:14:17 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[19-Dec-2025 09:13:18 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[04-Jan-2026 06:51:22 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[06-Jan-2026 11:04:48 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[16-Jan-2026 09:17:49 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[20-Jan-2026 08:57:11 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[30-Jan-2026 11:45:02 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[08-Feb-2026 16:59:23 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[14-Feb-2026 11:37:41 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[26-Feb-2026 23:39:24 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[10-Mar-2026 18:23:19 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[06-Apr-2026 00:00:40 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[02-May-2026 18:11:30 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[17-May-2026 10:52:58 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[17-May-2026 19:18:27 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[25-May-2026 03:36:47 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[30-May-2026 19:57:55 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[01-Jun-2026 15:01:24 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwenty/index.php on line 17

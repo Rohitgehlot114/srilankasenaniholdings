@@ -1,0 +1,88 @@
+[24-Aug-2025 11:17:22 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[29-Aug-2025 05:19:24 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[01-Sep-2025 08:16:29 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[01-Sep-2025 08:20:40 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[01-Sep-2025 16:52:49 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[01-Sep-2025 17:01:34 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[05-Sep-2025 13:48:55 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[10-Sep-2025 15:24:24 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[21-Sep-2025 17:35:38 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[21-Sep-2025 17:43:00 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[28-Sep-2025 17:42:31 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[30-Sep-2025 15:45:42 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[07-Oct-2025 06:35:02 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[11-Oct-2025 15:28:13 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[15-Oct-2025 21:19:09 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[15-Oct-2025 22:51:18 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[19-Oct-2025 21:18:11 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[10-Nov-2025 17:01:08 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[10-Nov-2025 17:08:23 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[16-Nov-2025 20:03:03 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[29-Nov-2025 17:49:54 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
+[03-Dec-2025 15:07:36 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147

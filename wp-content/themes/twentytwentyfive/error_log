@@ -1,0 +1,16 @@
+[21-Aug-2025 22:46:51 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[22-Aug-2025 13:56:32 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[22-Aug-2025 22:37:14 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[23-Aug-2025 09:18:12 America/Chicago] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/srilan78/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home1/srilan78/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25

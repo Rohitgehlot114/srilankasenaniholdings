@@ -1,0 +1,62 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 3 Jun, 2015, 11:43:43 AM
+    Author     : suraj
+*/
+.header {
+    background-color: #fff;
+    padding:20px;
+    left: 0;
+    right: 0;
+}
+
+.jetpack-modules {
+    display: inline-block;
+}
+
+.jp-text {
+    text-align: center;
+}
+
+.logo {
+    font-family: "Open Sans",sans-serif;
+    font-size: 35px;
+    line-height: 1.4em;
+    color: #000;
+}
+
+.jetpack-modules > a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.jetpack-modules > a:hover {
+    text-decoration: none;
+}
+
+.jp-button--settings{
+    background: #93b45f;
+    color: #e8eedf;
+    padding: 5px 15px 5px 15px;
+}
+
+.outer-wrapper{
+    margin-left: -20px;
+    min-height: 700px;
+}
+.section-divider{
+    border-color: #1FCCAD;
+}
+
+.donate-section{
+    float: right;
+    text-align: center;
+}
+
+.lightning-warning{
+    font-size: 1.2em;
+}
